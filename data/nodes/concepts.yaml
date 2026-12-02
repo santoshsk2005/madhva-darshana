@@ -1,0 +1,12 @@
+- id: concept:svatantra
+  kind: Concept
+  names: { sa: "स्वतन्त्र", iast: "svatantra", en: "independent" }
+  gloss:
+    text: "independent"      # literal dictionary sense of the word only
+    evidenceClass: E
+- id: concept:paratantra
+  kind: Concept
+  names: { sa: "परतन्त्र", iast: "paratantra", en: "dependent" }
+  gloss:
+    text: "dependent"
+    evidenceClass: E

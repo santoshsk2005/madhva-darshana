@@ -1,0 +1,11 @@
+id: claim:bhagavad-gita-commented-on-by-gita-bhashya
+subject: work:bhagavad-gita
+predicate: COMMENTED_ON_BY
+object: work:gita-bhashya
+assertedBy: editor
+citations:
+  - sourceId: src:gita-gita-dataset
+    locator: "data/commentary.json, author_id 5, entries keyed to Gita verses"
+    evidenceClass: F
+confidence: medium
+status: draft

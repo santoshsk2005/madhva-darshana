@@ -1,0 +1,5 @@
+- id: tattva:hari
+  kind: Tattva
+  names: { sa: "हरि", iast: "hari", en: "Sri Hari" }
+  aliases: [ "Vishnu", "Narayana" ]
+  description: null          # to be written from cited sources, not from memory

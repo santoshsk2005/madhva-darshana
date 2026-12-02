@@ -1,0 +1,11 @@
+id: claim:hari-has-attribute-svatantra
+subject: tattva:hari
+predicate: HAS_ATTRIBUTE
+object: concept:svatantra
+assertedBy: madhvacharya
+citations: []        # TODO: a registered edition of a Madhva work stating this, with exact locator
+confidence: low      # low = no evidence in the repository yet, not doubt about the doctrine
+status: draft
+notes: >
+  Central to the brief. Candidate source to research: Tattva Sankhyana (commonly said to open with the
+  svatantra/asvatantra division; not yet verified by us).

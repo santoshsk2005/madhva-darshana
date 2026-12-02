@@ -1,0 +1,9 @@
+id: claim:gita-bhashya-commented-on-by-prameya-dipika
+subject: work:gita-bhashya
+predicate: COMMENTED_ON_BY
+object: work:prameya-dipika
+assertedBy: editor
+citations: []        # the dataset keys Jayatirtha's text to Gita verses, which doesn't by itself show
+                     # it comments on Madhva's Bhashya. Needs a printed edition or catalogue.
+confidence: low
+status: draft
