@@ -1,0 +1,45 @@
+# Controlled vocabulary: node kinds.
+# Every node in data/nodes/ and data/texts/ must use one of these kinds and its id prefix.
+# Tutorial Step 5 (2026-12-02). Changes to this file need the owner's review.
+
+kinds:
+  Tattva:
+    prefix: "tattva:"
+    meaning: "An entity in the Madhva scheme of reality that can hold a Taratamya position: Sri Hari, deities, categories of jivas."
+    examples: [tattva:hari]
+  Concept:
+    prefix: "concept:"
+    meaning: "A philosophical idea or doctrine (e.g. pancha-bheda, svatantra, paratantra, taratamya, bhakti, mukti)."
+    examples: [concept:svatantra, concept:paratantra]
+  Work:
+    prefix: "work:"
+    meaning: "A text as an abstract work (independent of any edition): scripture, bhashya, prakarana, stotra, biography."
+    examples: [work:bhagavad-gita]
+    requiredFields: [attribution]   # established | traditional | disputed
+  Division:
+    prefix: "div:"
+    meaning: "A structural part of a work: chapter, adhyaya, pada, canto."
+    examples: [div:bg.13]
+  Passage:
+    prefix: "psg:"
+    meaning: "A citable unit of a work: verse, sutra, prose section."
+    examples: [psg:bg.2.17, psg:bg.13.0]
+  Commentary:
+    prefix: "cmt:"
+    meaning: "One unit of a commentary work on one or more passages."
+    examples: [cmt:gita-bhashya.2.17]
+  Person:
+    prefix: "person:"
+    meaning: "A human author, Acharya or scholar. Dates carry their uncertainty."
+    examples: [person:madhvacharya, person:jayatirtha]
+  Institution:
+    prefix: "inst:"
+    meaning: "A matha, university, library or publisher."
+  Source:
+    prefix: "src:"
+    meaning: "A concrete dataset, edition or manuscript in the source registry (data/sources/). Never a node in the public graph's philosophical layer; used for citations."
+    examples: [src:gita-gita-dataset]
+
+idRules:
+  - "lowercase ASCII, digits, '.', '-' after the prefix"
+  - "ids are permanent; never rename, add a new id and mark the old one deprecated"

@@ -60,8 +60,9 @@ When unsure about a philosophical or textual claim, say so plainly and mark the 
   **If any integrity check fails, the build writes nothing.**
 - Neo4j, PostgreSQL and object storage are later-phase options, not MVP dependencies. See
   `docs/ARCHITECTURE.md`.
-- IDs are stable, lowercase, prefixed by kind: `deity:hari`, `concept:pancha-bheda`, `work:gita-bhashya`,
-  `verse:bg.2.17`, `src:gita-gita-dataset`, `acharya:jayatirtha`, `claim:...`.
+- IDs are stable, lowercase, prefixed by kind as defined in `data/ontology/node-kinds.yaml`:
+  `tattva:hari`, `concept:pancha-bheda`, `work:gita-bhashya`, `psg:bg.2.17`, `person:jayatirtha`,
+  `src:gita-gita-dataset`, `claim:...`.
 - Sanskrit is stored as Unicode Devanagari (NFC). IAST is derived by a deterministic transliterator and
   stored alongside for review. Regional scripts (Kannada, Telugu) are derived on the fly and labelled as
   transliterations.
