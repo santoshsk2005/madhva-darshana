@@ -1,0 +1,62 @@
+id: src:gita-gita-dataset
+title: "The Bhagavad Gita in JSON (gita/gita)"
+kind: dataset
+maintainer: "The Gita Initiative (GitHub organisation 'gita'); README links bhagavadgita.io and vedvyas.org"
+
+contents:
+  # Only the parts we plan to use in the MVP. Each keeps its own author and attribution.
+  - part: "Bhagavad Gita mula text (Sanskrit verses)"
+    file: data/verse.json
+    author: "traditionally Vyasa (as part of the Mahabharata)"
+    attribution: traditional
+  - part: "Gita Bhashya of Sri Madhvacharya (Sanskrit)"
+    file: data/commentary.json
+    datasetAuthorId: 5        # authorName "Sri Madhavacharya" in the dataset
+    author: "person:madhvacharya"
+    attribution: established  # Madhva's authorship of a Gita Bhashya is standard; edition used here is NOT known
+  - part: "Prameya Dipika of Sri Jayatirtha (Sanskrit)"
+    file: data/commentary.json
+    datasetAuthorId: 11       # authorName "Sri Jayatritha" in the dataset
+    author: "person:jayatirtha"
+    attribution: established  # work title per GitaViswa's labels; not yet confirmed from the dataset itself
+
+language: sa
+script: Devanagari
+
+edition: unknown        # the repository does not say which printed edition was digitised
+publisher: unknown
+year: unknown
+volume: null
+pages: null
+
+locatorScheme: >
+  chapter.verse; the dataset has 701 verse entries (it includes a 13.1 that the traditional
+  700-verse count omits, per GitaViswa's README). Mapping to our chosen numbering is decided in Step 4.
+
+repository: GitHub
+url: https://github.com/gita/gita
+version: c6fce39595445768876ddbb8d1268a9c935e1d2b   # commit inspected (dated 2023-01-29)
+accessedAt: 2026-12-02
+
+rights:
+  licence: Unlicense
+  licenceFile: LICENSE
+  notes: >
+    The Unlicense dedicates the maintainers' own work to the public domain. It cannot by itself grant
+    rights in third-party material they did not own, such as a modern edition's typeset text or a
+    translator's translation. The Sanskrit works of Madhva and Jayatirtha are centuries old, but the
+    digitised edition is unidentified. Open question: confirm the digitisation source before
+    publishing large amounts of this text.
+
+verification: unverified
+defaultEvidenceClass: F   # becomes B (commentary) only per passage, after checking against a known edition
+
+reviewerNotes: |
+  2026-12-02 (Claude, with Santosh):
+  - Cloned the repository at the commit above and read LICENSE and README.
+  - data/commentary.json has 701 entries for author 5 and 701 for author 11; many are placeholders.
+    The first Madhva entry reads "Sri Madhvacharya did not comment on this sloka. The commentary
+    starts from 2.11." This is the dataset's own note and has not been checked against an edition.
+  - No statement in the repository identifies the printed edition behind the Sanskrit commentaries.
+  - TODO: identify the edition; spot-check several verses against a printed edition; then upgrade
+    individual passages from F to B.
