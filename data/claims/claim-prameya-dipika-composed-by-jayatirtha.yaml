@@ -1,0 +1,14 @@
+id: claim:prameya-dipika-composed-by-jayatirtha
+subject: work:prameya-dipika
+predicate: COMPOSED_BY
+object: person:jayatirtha
+assertedBy: editor
+citations:
+  - sourceId: src:gita-gita-dataset
+    locator: "data/commentary.json, author_id 11 ('Sri Jayatritha')"
+    evidenceClass: F
+    note: >
+      The dataset gives the author name but not the work title; the title 'Prameya-dipika' comes from
+      GitaViswa's labels. Both need confirming from a printed edition.
+confidence: medium
+status: draft

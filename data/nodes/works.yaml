@@ -1,0 +1,12 @@
+- id: work:bhagavad-gita
+  kind: Work
+  names: { sa: "भगवद्गीता", iast: "bhagavadgītā", en: "Bhagavad Gita" }
+  attribution: traditional   # traditionally part of the Mahabharata, attributed to Vyasa
+- id: work:gita-bhashya
+  kind: Work
+  names: { iast: "gītābhāṣya", en: "Gita Bhashya (Madhva)" }
+  attribution: established
+- id: work:prameya-dipika
+  kind: Work
+  names: { iast: "prameyadīpikā", en: "Prameya Dipika (Jayatirtha)" }
+  attribution: established

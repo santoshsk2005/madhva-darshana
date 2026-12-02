@@ -1,0 +1,12 @@
+id: claim:gita-bhashya-composed-by-madhvacharya
+subject: work:gita-bhashya
+predicate: COMPOSED_BY
+object: person:madhvacharya
+assertedBy: editor
+citations:
+  - sourceId: src:gita-gita-dataset
+    locator: "data/commentary.json, author_id 5 ('Sri Madhavacharya')"
+    evidenceClass: F
+    note: "The dataset labels the commentary with this author. It does not cite an edition."
+confidence: medium
+status: draft        # COMPOSED_BY needs attribution evidence of class B, C or D; F is not enough

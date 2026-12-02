@@ -1,0 +1,9 @@
+- id: person:madhvacharya
+  kind: Person
+  names: { iast: "madhvācārya", en: "Sri Madhvacharya" }
+  aliases: [ "Ananda Tirtha", "Purnaprajna" ]
+  dates: unknown             # to be recorded from a cited source, with its uncertainty
+- id: person:jayatirtha
+  kind: Person
+  names: { iast: "jayatīrtha", en: "Sri Jayatirtha" }
+  dates: unknown

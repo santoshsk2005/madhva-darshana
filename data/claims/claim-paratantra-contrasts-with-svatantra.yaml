@@ -1,0 +1,8 @@
+id: claim:paratantra-contrasts-with-svatantra
+subject: concept:paratantra
+predicate: CONTRASTS_WITH
+object: concept:svatantra
+assertedBy: madhvacharya
+citations: []        # TODO: same research as claim:hari-has-attribute-svatantra
+confidence: low
+status: draft
