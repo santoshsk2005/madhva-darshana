@@ -1,0 +1,47 @@
+# Bhagavad Gita: numbering convention used throughout Madhva Darshana.
+# Decided in tutorial Step 4 (2026-12-02), owner's choice: traditional 700-verse numbering.
+# Revisit if a Madhva-tradition printed edition (our future reference edition) numbers differently.
+
+work: work:bhagavad-gita
+canonical: traditional-700
+canonicalTotal: 700
+
+# Verses per chapter in the canonical numbering.
+# Derived from src:gita-gita-dataset (commit c6fce39) minus its one extra verse in chapter 13.
+# Status: derived, not yet checked against a printed edition.
+versesPerChapter:
+  1: 47
+  2: 72
+  3: 43
+  4: 42
+  5: 29
+  6: 47
+  7: 30
+  8: 28
+  9: 34
+  10: 42
+  11: 55
+  12: 20
+  13: 34
+  14: 27
+  15: 20
+  16: 24
+  17: 28
+  18: 78
+
+extraVerses:
+  - id: psg:bg.13.0
+    canonical: false
+    speaker: Arjuna
+    incipit: "प्रकृतिं पुरुषं चैव क्षेत्रं क्षेत्रज्ञमेव च"
+    note: >
+      Present in some recensions and in src:gita-gita-dataset as 13.1; outside the traditional
+      700 count. In that dataset, Madhva's and Jayatirtha's commentaries are marked as not
+      commenting on it.
+
+sourceMappings:
+  src:gita-gita-dataset:
+    chapter13:
+      "1": psg:bg.13.0          # dataset 13.1 → the extra verse
+      rule: "dataset 13.n (n ≥ 2) → canonical 13.(n-1)"
+    otherChapters: "dataset c.v → canonical c.v (unchanged)"
